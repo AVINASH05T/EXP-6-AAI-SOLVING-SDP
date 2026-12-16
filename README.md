@@ -2,8 +2,8 @@
 ## By Dr. N SARAVANAN, TSML006,ASSISTANT PROFESSOR,AIML,SEC
 ### Date: 11-12-2026
 
-Name : AVINASH T
-Register No : 212223230026
+## Name : AVINASH T
+## Register No : 212223230026
 
 A compact Python implementation of two dynamic-programming methods for solving a stochastic grid-world Markov decision process (MDP):
 
